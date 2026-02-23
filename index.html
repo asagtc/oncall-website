@@ -7,27 +7,34 @@
   <meta name="description" content="CRM, Accounting, HR, Inventory, Chat, Helpdesk, Meetings, and more — all in one platform. Replace 10+ tools with OnCall.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
   <!-- Navigation -->
   <nav id="navbar">
-    <div class="nav-inner">
-      <a href="#" class="logo">
-        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#111"/><path d="M10 16a6 6 0 1112 0 6 6 0 01-12 0z" stroke="#fff" stroke-width="2"/><circle cx="16" cy="10" r="2" fill="#4ade80"/></svg>
+    <div class="container nav-inner">
+      <a href="/" class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="#0055FF"/>
+          <path d="M10 16a6 6 0 1112 0 6 6 0 01-12 0z" stroke="#fff" stroke-width="2.5"/>
+          <circle cx="16" cy="10" r="2" fill="#4ade80"/>
+        </svg>
         <span>OnCall</span>
       </a>
-      <div class="nav-links">
+      <div class="nav-links" id="navLinks">
         <a href="#features">Features</a>
         <a href="#modules">Modules</a>
         <a href="#pricing">Pricing</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
       </div>
-      <div class="nav-actions">
-        <a href="#" class="btn-ghost">Sign in</a>
-        <a href="#" class="btn-primary">Start Free Trial</a>
+      <div class="nav-actions" id="navActions">
+        <a href="#" class="btn btn-ghost">Sign In</a>
+        <a href="#" class="btn btn-primary">Get Started</a>
       </div>
-      <button class="mobile-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open'); document.querySelector('.nav-actions').classList.toggle('open')">
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
         <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
@@ -35,70 +42,51 @@
 
   <!-- Hero -->
   <section class="hero">
-    <div class="hero-badge">Trusted by 2,000+ teams worldwide</div>
-    <h1>One platform to run<br><span class="gradient-text">your entire business</span></h1>
-    <p class="hero-sub">CRM, Accounting, HR, Inventory, Chat, Helpdesk, Meetings, and more — unified in one blazing-fast workspace. Replace the tools you're overpaying for.</p>
-    <div class="hero-cta">
-      <a href="#" class="btn-primary btn-lg">Get Started Free <span>&rarr;</span></a>
-      <a href="#" class="btn-outline btn-lg">Book a Demo</a>
-    </div>
-    <div class="hero-proof">
-      <div class="avatars">
-        <div class="avatar" style="background:#e0e7ff">A</div>
-        <div class="avatar" style="background:#d1fae5">B</div>
-        <div class="avatar" style="background:#fef3c7">C</div>
-        <div class="avatar" style="background:#fce7f3">D</div>
-        <div class="avatar" style="background:#e0e7ff">E</div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-decorators">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#EEF2FF"/><path d="M16 24h16M24 16v16" stroke="#0055FF" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#F0FDF4"/><path d="M18 30l4-12 4 12M19.5 26h5" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h1>Run your entire business with OnCall's powerful all-in-one platform</h1>
+        <p class="hero-sub">OnCall provides the adaptability, transparency, and unified tools you need to drive every department — from sales to support to HR — to successful outcomes.</p>
+        <div class="hero-cta">
+          <a href="#" class="btn btn-primary btn-lg">Discover Now <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          <a href="#" class="btn btn-outline btn-lg">Start for Free <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        </div>
       </div>
-      <span>Join 10,000+ professionals already on OnCall</span>
-    </div>
-    <div class="hero-image">
-      <div class="browser-frame">
-        <div class="browser-dots"><span></span><span></span><span></span></div>
-        <div class="app-preview">
-          <div class="preview-sidebar">
-            <div class="preview-logo">OnCall</div>
-            <div class="preview-nav-item active">Dashboard</div>
-            <div class="preview-nav-item">CRM</div>
-            <div class="preview-nav-item">Chat</div>
-            <div class="preview-nav-item">Helpdesk</div>
-            <div class="preview-nav-item">Accounting</div>
-            <div class="preview-nav-item">HR</div>
-            <div class="preview-nav-item">Inventory</div>
-          </div>
-          <div class="preview-main">
-            <div class="preview-header">
-              <div class="preview-breadcrumb">Dashboard</div>
-              <div class="preview-user">👤</div>
+      <div class="hero-visual">
+        <div class="hero-graphic">
+          <!-- App dashboard illustration -->
+          <div class="dash-mock">
+            <div class="dash-sidebar">
+              <div class="dash-logo-mark"></div>
+              <div class="dash-nav-dots"><span></span><span></span><span></span><span></span><span></span><span></span></div>
             </div>
-            <div class="preview-grid">
-              <div class="preview-card stat">
-                <div class="stat-label">Revenue</div>
-                <div class="stat-value">$128,400</div>
-                <div class="stat-change up">+12.5%</div>
+            <div class="dash-body">
+              <div class="dash-topbar"></div>
+              <div class="dash-stats">
+                <div class="dash-stat"><div class="ds-bar" style="height:60%"></div></div>
+                <div class="dash-stat"><div class="ds-bar" style="height:85%"></div></div>
+                <div class="dash-stat"><div class="ds-bar" style="height:45%"></div></div>
+                <div class="dash-stat"><div class="ds-bar" style="height:70%"></div></div>
               </div>
-              <div class="preview-card stat">
-                <div class="stat-label">Deals Won</div>
-                <div class="stat-value">47</div>
-                <div class="stat-change up">+8.3%</div>
-              </div>
-              <div class="preview-card stat">
-                <div class="stat-label">Open Tickets</div>
-                <div class="stat-value">23</div>
-                <div class="stat-change down">-15%</div>
-              </div>
-              <div class="preview-card stat">
-                <div class="stat-label">Team Online</div>
-                <div class="stat-value">18</div>
-                <div class="stat-change">Active</div>
+              <div class="dash-chart">
+                <svg viewBox="0 0 300 80" preserveAspectRatio="none">
+                  <path d="M0,60 C50,50 80,20 120,35 C160,50 200,10 250,25 C280,32 290,20 300,22" fill="none" stroke="#0055FF" stroke-width="2"/>
+                  <path d="M0,60 C50,50 80,20 120,35 C160,50 200,10 250,25 C280,32 290,20 300,22 V80 H0 Z" fill="url(#heroGrad)" opacity="0.15"/>
+                  <defs><linearGradient id="heroGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0055FF"/><stop offset="100%" stop-color="#0055FF" stop-opacity="0"/></linearGradient></defs>
+                </svg>
               </div>
             </div>
-            <div class="preview-chart">
-              <svg viewBox="0 0 400 100" class="chart-line">
-                <polyline points="0,80 40,70 80,75 120,50 160,55 200,30 240,35 280,20 320,25 360,10 400,15" fill="none" stroke="#4ade80" stroke-width="2"/>
-                <polyline points="0,80 40,70 80,75 120,50 160,55 200,30 240,35 280,20 320,25 360,10 400,15" fill="url(#chartGrad)" stroke="none"/>
-                <defs><linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4ade80" stop-opacity="0.3"/><stop offset="100%" stop-color="#4ade80" stop-opacity="0"/></linearGradient></defs>
-              </svg>
+            <!-- Floating cards -->
+            <div class="float-card fc-1">
+              <div class="fc-icon green"></div>
+              <div><div class="fc-title">Revenue</div><div class="fc-val">$128,400 <span class="fc-up">+12.5%</span></div></div>
+            </div>
+            <div class="float-card fc-2">
+              <div class="fc-icon blue"></div>
+              <div><div class="fc-title">Deals Won</div><div class="fc-val">47 this month</div></div>
             </div>
           </div>
         </div>
@@ -106,235 +94,393 @@
     </div>
   </section>
 
-  <!-- Logos -->
-  <section class="logos">
-    <p>Replacing tools your team already uses</p>
-    <div class="logo-grid">
-      <span>Salesforce</span><span>HubSpot</span><span>QuickBooks</span><span>Slack</span><span>Zendesk</span><span>Zoom</span><span>Asana</span><span>Dropbox</span>
-    </div>
-  </section>
+  <!-- Feature Blocks (alternating) -->
+  <section id="features" class="feature-blocks">
+    <div class="container">
+      <div class="section-label">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect width="20" height="20" rx="4" fill="#EEF2FF"/><path d="M6 10h8M10 6v8" stroke="#0055FF" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>Features</span>
+      </div>
 
-  <!-- Features -->
-  <section id="features" class="features">
-    <div class="section-header">
-      <div class="pill">Features</div>
-      <h2>Everything your business needs.<br>Nothing it doesn't.</h2>
-      <p>Stop switching between apps. OnCall brings every tool your team needs into a single, coherent workspace.</p>
-    </div>
-    <div class="features-grid">
-      <div class="feature-card">
-        <div class="feature-icon" style="background:#e0e7ff;color:#4f46e5">
-          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <!-- Block 1 -->
+      <div class="fb-row">
+        <div class="fb-text">
+          <div class="fb-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#EEF2FF"/><path d="M14 20h12M20 14v12" stroke="#0055FF" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h2>Unified CRM & Deal Pipeline</h2>
+          <p>Easily manage contacts, companies, and deals with customizable pipelines. Track every interaction and never let a lead fall through the cracks.</p>
         </div>
-        <h3>Real-Time Collaboration</h3>
-        <p>Chat, video meetings, screen sharing, and file sharing — all built in. No more juggling Slack, Zoom, and Dropbox.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon" style="background:#d1fae5;color:#059669">
-          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        <div class="fb-image">
+          <div class="fb-img-placeholder p1">
+            <div class="mock-pipeline">
+              <div class="mp-col"><div class="mp-header">Qualified</div><div class="mp-card"></div><div class="mp-card"></div></div>
+              <div class="mp-col"><div class="mp-header">Proposal</div><div class="mp-card active"></div></div>
+              <div class="mp-col"><div class="mp-header">Negotiation</div><div class="mp-card"></div><div class="mp-card"></div><div class="mp-card"></div></div>
+              <div class="mp-col"><div class="mp-header">Won</div><div class="mp-card won"></div></div>
+            </div>
+          </div>
         </div>
-        <h3>Unified Data Layer</h3>
-        <p>Every module shares one source of truth. Your CRM contacts, invoices, and support tickets are seamlessly linked.</p>
       </div>
-      <div class="feature-card">
-        <div class="feature-icon" style="background:#fef3c7;color:#d97706">
-          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
-        </div>
-        <h3>Enterprise Security</h3>
-        <p>Role-based access control, audit logging, and data isolation. Built for compliance from day one.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon" style="background:#fce7f3;color:#db2777">
-          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-        </div>
-        <h3>Blazing Fast</h3>
-        <p>Built on Cloudflare's global edge network. Sub-100ms responses worldwide. Your team never waits.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon" style="background:#e0e7ff;color:#4f46e5">
-          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-        </div>
-        <h3>Multi-Tenant</h3>
-        <p>Complete data isolation between organizations. Manage multiple businesses from a single account.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon" style="background:#d1fae5;color:#059669">
-          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-        </div>
-        <h3>Multi-Channel Support</h3>
-        <p>Reach customers on WhatsApp, email, web widget, and API. All conversations in one inbox.</p>
-      </div>
-    </div>
-  </section>
 
-  <!-- Modules -->
-  <section id="modules" class="modules">
-    <div class="section-header">
-      <div class="pill">Modules</div>
-      <h2>10+ integrated modules.<br>One subscription.</h2>
-      <p>Each module is powerful on its own. Together, they're unstoppable.</p>
-    </div>
-    <div class="modules-grid">
-      <div class="module-card">
-        <div class="module-icon">📊</div>
-        <h3>CRM</h3>
-        <p>Contacts, companies, deals, pipelines, activities. Full sales lifecycle management.</p>
+      <!-- Block 2 -->
+      <div class="fb-row reverse">
+        <div class="fb-text">
+          <div class="fb-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#F0FDF4"/><path d="M13 27l5-14 5 14M15 23h6" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h2>Advanced Reporting & Analytics</h2>
+          <p>Track performance across every module, monitor key metrics, and make data-driven decisions with built-in dashboards and reports.</p>
+        </div>
+        <div class="fb-image">
+          <div class="fb-img-placeholder p2">
+            <div class="mock-chart-group">
+              <div class="mcg-bar-chart">
+                <div class="mcg-bar" style="height:40%"></div>
+                <div class="mcg-bar" style="height:65%"></div>
+                <div class="mcg-bar" style="height:50%"></div>
+                <div class="mcg-bar" style="height:80%"></div>
+                <div class="mcg-bar" style="height:55%"></div>
+                <div class="mcg-bar" style="height:70%"></div>
+              </div>
+              <div class="mcg-donut">
+                <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#E5E7EB" stroke-width="12"/><circle cx="50" cy="50" r="40" fill="none" stroke="#0055FF" stroke-width="12" stroke-dasharray="175 251" stroke-dashoffset="-30" stroke-linecap="round"/><circle cx="50" cy="50" r="40" fill="none" stroke="#4ade80" stroke-width="12" stroke-dasharray="60 251" stroke-dashoffset="-205" stroke-linecap="round"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="module-card">
-        <div class="module-icon">💬</div>
-        <h3>Chat</h3>
-        <p>Channels, DMs, threads, reactions, file sharing. Real-time team communication.</p>
-      </div>
-      <div class="module-card">
-        <div class="module-icon">🎥</div>
-        <h3>Meetings</h3>
-        <p>HD video calls, screen sharing, and recording. Built-in, no extra app needed.</p>
-      </div>
-      <div class="module-card">
-        <div class="module-icon">🎫</div>
-        <h3>Helpdesk</h3>
-        <p>Multi-channel inbox, routing, canned responses, SLA tracking, and analytics.</p>
-      </div>
-      <div class="module-card">
-        <div class="module-icon">📒</div>
-        <h3>Accounting</h3>
-        <p>Invoices, bills, payments, journal entries, chart of accounts. Double-entry bookkeeping.</p>
-      </div>
-      <div class="module-card">
-        <div class="module-icon">👥</div>
-        <h3>HR</h3>
-        <p>Employee directory, departments, leave management, attendance, payroll, and reviews.</p>
-      </div>
-      <div class="module-card">
-        <div class="module-icon">📦</div>
-        <h3>Inventory</h3>
-        <p>Products, warehouses, stock levels, purchase orders, sales orders. Full supply chain.</p>
-      </div>
-      <div class="module-card">
-        <div class="module-icon">🏪</div>
-        <h3>Point of Sale</h3>
-        <p>Multi-terminal POS with sessions, transactions, refunds, and inventory sync.</p>
-      </div>
-      <div class="module-card">
-        <div class="module-icon">📱</div>
-        <h3>Social Media</h3>
-        <p>Schedule, publish, and analyze across Twitter, Facebook, Instagram, LinkedIn, and TikTok.</p>
-      </div>
-      <div class="module-card">
-        <div class="module-icon">📁</div>
-        <h3>Drive</h3>
-        <p>Cloud file storage with folders, sharing, permissions, and trash recovery.</p>
+
+      <!-- Block 3 -->
+      <div class="fb-row">
+        <div class="fb-text">
+          <div class="fb-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#FEF3C7"/><path d="M15 26l3-3 3 3 5-5" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="18" r="2" stroke="#d97706" stroke-width="2"/></svg>
+          </div>
+          <h2>Real-Time Chat & Video Meetings</h2>
+          <p>Communicate instantly with channels, DMs, and threads. Jump into HD video meetings with screen sharing — no third-party apps required.</p>
+        </div>
+        <div class="fb-image">
+          <div class="fb-img-placeholder p3">
+            <div class="mock-chat">
+              <div class="mc-sidebar"><div class="mc-ch"></div><div class="mc-ch active"></div><div class="mc-ch"></div><div class="mc-ch"></div></div>
+              <div class="mc-main">
+                <div class="mc-msg"><div class="mc-avatar"></div><div class="mc-bubble"></div></div>
+                <div class="mc-msg right"><div class="mc-bubble blue"></div><div class="mc-avatar blue"></div></div>
+                <div class="mc-msg"><div class="mc-avatar"></div><div class="mc-bubble"></div></div>
+                <div class="mc-input"></div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Comparison -->
-  <section class="comparison">
-    <div class="section-header">
-      <div class="pill">Save Money</div>
-      <h2>Stop overpaying for<br>disconnected tools</h2>
-      <p>Here's what you'd spend on separate tools vs. OnCall.</p>
-    </div>
-    <div class="comparison-table">
-      <div class="comp-row header">
-        <span>Tool Category</span>
-        <span>Separate Tools</span>
-        <span>OnCall</span>
+  <!-- Achievement Cards -->
+  <section class="achievements">
+    <div class="container achieve-grid">
+      <div class="achieve-card">
+        <div class="achieve-icon">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#EEF2FF"/><path d="M16 32V20l8-6 8 6v12H16z" stroke="#0055FF" stroke-width="2.5" stroke-linejoin="round"/><rect x="20" y="26" width="8" height="6" rx="1" stroke="#0055FF" stroke-width="2"/></svg>
+        </div>
+        <h3>Achieve more with OnCall's powerful business management suite</h3>
+        <p>No matter the scale or complexity, OnCall provides you with powerful tools to manage every aspect of your business effectively — from sales to support to HR.</p>
+        <a href="#modules" class="link-arrow">Discover More <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
       </div>
-      <div class="comp-row"><span>CRM</span><span>$75/user/mo</span><span class="included">Included</span></div>
-      <div class="comp-row"><span>Chat & Meetings</span><span>$25/user/mo</span><span class="included">Included</span></div>
-      <div class="comp-row"><span>Helpdesk</span><span>$49/user/mo</span><span class="included">Included</span></div>
-      <div class="comp-row"><span>Accounting</span><span>$30/mo</span><span class="included">Included</span></div>
-      <div class="comp-row"><span>HR & Payroll</span><span>$40/user/mo</span><span class="included">Included</span></div>
-      <div class="comp-row"><span>Inventory</span><span>$35/mo</span><span class="included">Included</span></div>
-      <div class="comp-row"><span>Cloud Storage</span><span>$15/user/mo</span><span class="included">Included</span></div>
-      <div class="comp-row"><span>Social Media</span><span>$50/mo</span><span class="included">Included</span></div>
-      <div class="comp-row total">
-        <span>Total (10 users)</span>
-        <span class="old-price">$2,205/mo</span>
-        <span class="new-price">From $29/user/mo</span>
+      <div class="achieve-card">
+        <div class="achieve-icon">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#F0FDF4"/><path d="M17 31h14M20 27h8M15 23h18" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Adaptable management for every team size with OnCall</h3>
+        <p>OnCall provides the comprehensive management features your team needs to succeed — whether you're a 3-person startup or a 300-person enterprise.</p>
+        <a href="#pricing" class="link-arrow">Explore More <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modules Explored Grid -->
+  <section id="modules" class="modules-explored">
+    <div class="container">
+      <div class="section-label">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect width="20" height="20" rx="4" fill="#F0FDF4"/><path d="M7 10l2 2 4-4" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Modules</span>
+      </div>
+      <div class="section-header">
+        <h2>10+ integrated modules, one platform</h2>
+        <p>Each module is powerful on its own. Together, they're unstoppable.</p>
+      </div>
+      <div class="modules-grid">
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#EEF2FF"/><path d="M10 22v-4l6-4 6 4v4" stroke="#0055FF" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="11" r="3" stroke="#0055FF" stroke-width="2"/></svg></div>
+          <h4>CRM</h4>
+          <p>Contacts, companies, deals, pipelines, and activities. Full sales lifecycle management with custom fields.</p>
+        </div>
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#F0FDF4"/><path d="M10 14h8M10 18h5" stroke="#16a34a" stroke-width="2" stroke-linecap="round"/><rect x="8" y="10" width="16" height="12" rx="2" stroke="#16a34a" stroke-width="2"/></svg></div>
+          <h4>Chat</h4>
+          <p>Channels, DMs, threads, reactions, pins, and file sharing. Real-time team communication built right in.</p>
+        </div>
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#FEF3C7"/><rect x="9" y="11" width="14" height="10" rx="2" stroke="#d97706" stroke-width="2"/><path d="M9 14l7 4 7-4" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/></svg></div>
+          <h4>Meetings</h4>
+          <p>HD video calls, screen sharing, and recording. Built-in with no extra app needed for your team.</p>
+        </div>
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#FCE7F3"/><path d="M10 16l4 4 8-8" stroke="#db2777" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Helpdesk</h4>
+          <p>Multi-channel inbox, conversation routing, canned responses, team management, and analytics.</p>
+        </div>
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#EEF2FF"/><rect x="10" y="10" width="12" height="12" rx="2" stroke="#0055FF" stroke-width="2"/><path d="M14 10V8M18 10V8M10 15h12" stroke="#0055FF" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h4>Accounting</h4>
+          <p>Invoices, bills, payments, journal entries, chart of accounts, and tax management.</p>
+        </div>
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#F0FDF4"/><circle cx="16" cy="13" r="4" stroke="#16a34a" stroke-width="2"/><path d="M10 24c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#16a34a" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h4>HR</h4>
+          <p>Employee directory, departments, leave management, attendance, payroll, and performance reviews.</p>
+        </div>
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#FEF3C7"/><rect x="10" y="12" width="12" height="10" rx="2" stroke="#d97706" stroke-width="2"/><path d="M13 12V9a3 3 0 016 0v3" stroke="#d97706" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h4>Inventory</h4>
+          <p>Products, warehouses, stock levels, purchase orders, and sales orders. Full supply chain visibility.</p>
+        </div>
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#FCE7F3"/><rect x="10" y="10" width="12" height="12" rx="2" stroke="#db2777" stroke-width="2"/><path d="M15 14v4h4" stroke="#db2777" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Point of Sale</h4>
+          <p>Multi-terminal POS with sessions, transactions, refunds, and real-time inventory sync.</p>
+        </div>
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#EEF2FF"/><circle cx="16" cy="16" r="6" stroke="#0055FF" stroke-width="2"/><path d="M16 12v4l3 2" stroke="#0055FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Social Media</h4>
+          <p>Schedule, publish, and analyze across Twitter, Facebook, Instagram, LinkedIn, and TikTok.</p>
+        </div>
+        <div class="mod-card">
+          <div class="mod-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#F0FDF4"/><path d="M12 14l4-4 4 4M12 18l4 4 4-4" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Drive</h4>
+          <p>Cloud file storage with folders, sharing, permissions, and trash recovery for your team.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Pricing -->
   <section id="pricing" class="pricing">
-    <div class="section-header">
-      <div class="pill">Pricing</div>
-      <h2>Simple, transparent pricing</h2>
-      <p>No hidden fees. No per-module charges. Everything included.</p>
-    </div>
-    <div class="pricing-grid">
-      <div class="price-card">
-        <div class="price-name">Starter</div>
-        <div class="price-amount">$0<span>/mo</span></div>
-        <div class="price-desc">For individuals getting started</div>
-        <ul>
-          <li>Up to 3 users</li>
-          <li>All modules included</li>
-          <li>1 GB storage</li>
-          <li>Community support</li>
-        </ul>
-        <a href="#" class="btn-outline">Get Started</a>
+    <div class="container">
+      <div class="section-label">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect width="20" height="20" rx="4" fill="#FEF3C7"/><path d="M10 5v10M7 8h6" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>Pricing Plan</span>
       </div>
-      <div class="price-card popular">
-        <div class="popular-badge">Most Popular</div>
-        <div class="price-name">Business</div>
-        <div class="price-amount">$29<span>/user/mo</span></div>
-        <div class="price-desc">For growing teams</div>
-        <ul>
-          <li>Unlimited users</li>
-          <li>All modules included</li>
-          <li>100 GB storage</li>
-          <li>Priority support</li>
-          <li>Custom roles & permissions</li>
-          <li>Audit logging</li>
-        </ul>
-        <a href="#" class="btn-primary">Start Free Trial</a>
-      </div>
-      <div class="price-card">
-        <div class="price-name">Enterprise</div>
-        <div class="price-amount">Custom</div>
-        <div class="price-desc">For large organizations</div>
-        <ul>
-          <li>Everything in Business</li>
-          <li>Unlimited storage</li>
-          <li>Dedicated support</li>
-          <li>SSO & SAML</li>
-          <li>Custom integrations</li>
-          <li>SLA guarantee</li>
-        </ul>
-        <a href="#" class="btn-outline">Contact Sales</a>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="price-name">Starter</div>
+          <div class="price-amount">$0 <span>USD</span></div>
+          <p class="price-desc">The perfect plan for individuals and small teams getting started with OnCall.</p>
+          <a href="#" class="btn btn-outline btn-block">Get Started</a>
+          <div class="price-note">No credit card required</div>
+          <ul class="price-features">
+            <li>Access to all core modules</li>
+            <li>Basic reporting dashboard</li>
+            <li>Up to 3 user seats</li>
+            <li>1 GB cloud storage</li>
+            <li>Community support</li>
+          </ul>
+        </div>
+        <div class="price-card popular">
+          <div class="popular-badge">Popular</div>
+          <div class="price-name">Business</div>
+          <div class="price-amount">$29.99 <span>USD /user/mo</span></div>
+          <p class="price-desc">Elevate your productivity with our Business plan for growing teams.</p>
+          <a href="#" class="btn btn-primary btn-block">Start Free Trial</a>
+          <div class="price-note">14-day free trial included</div>
+          <ul class="price-features">
+            <li>Everything in Starter, plus</li>
+            <li>Advanced analytics & reporting</li>
+            <li>Custom roles & permissions</li>
+            <li>100 GB cloud storage</li>
+            <li>Priority email support</li>
+          </ul>
+        </div>
+        <div class="price-card popular">
+          <div class="popular-badge">Popular</div>
+          <div class="price-name">Enterprise</div>
+          <div class="price-amount">$99.99 <span>USD /user/mo</span></div>
+          <p class="price-desc">For large organizations with complex needs that require personalized support.</p>
+          <a href="#" class="btn btn-primary btn-block">Contact Sales</a>
+          <div class="price-note">Custom onboarding included</div>
+          <ul class="price-features">
+            <li>Everything in Business, plus</li>
+            <li>Customized onboarding & training</li>
+            <li>Custom integrations via API</li>
+            <li>Unlimited cloud storage</li>
+            <li>Unlimited user seats</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="final-cta">
-    <h2>Ready to simplify your business?</h2>
-    <p>Join thousands of teams running their entire operation on OnCall.</p>
-    <div class="hero-cta">
-      <a href="#" class="btn-primary btn-lg">Start Your Free Trial <span>&rarr;</span></a>
+  <!-- Reviews -->
+  <section id="reviews" class="reviews">
+    <div class="container">
+      <div class="section-label">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect width="20" height="20" rx="4" fill="#FCE7F3"/><path d="M10 6l1.5 3 3.5.5-2.5 2.5.5 3.5L10 14l-3 1.5.5-3.5L5 9.5 8.5 9z" stroke="#db2777" stroke-width="1.2" stroke-linejoin="round"/></svg>
+        <span>Reviews</span>
+      </div>
+      <div class="reviews-carousel" id="reviewsCarousel">
+        <div class="reviews-track" id="reviewsTrack">
+          <div class="review-card">
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"OnCall has revolutionized how we manage our entire operation. The unified platform eliminated our need for 6 separate tools. Our team's efficiency improved dramatically."</p>
+            <div class="review-author">
+              <div class="review-avatar" style="background:#EEF2FF;color:#0055FF">SN</div>
+              <div><strong>Sarah Nguyen</strong><br><span>COO, TechVenture Inc.</span></div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Moving from Salesforce + Zendesk + Slack to OnCall saved us over $2,000/month. The fact that everything is integrated makes our sales and support teams so much faster."</p>
+            <div class="review-author">
+              <div class="review-avatar" style="background:#F0FDF4;color:#16a34a">JM</div>
+              <div><strong>James Mitchell</strong><br><span>VP Sales, GrowthLabs</span></div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"The helpdesk module alone is worth the price. Multi-channel inbox with WhatsApp integration, plus having the CRM context right there when handling tickets — game changer."</p>
+            <div class="review-author">
+              <div class="review-avatar" style="background:#FEF3C7;color:#d97706">AP</div>
+              <div><strong>Amira Patel</strong><br><span>Head of Support, Flowbase</span></div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"We run our entire retail operation on OnCall — inventory, POS, accounting, and CRM. It's incredibly fast and the real-time sync between modules is flawless."</p>
+            <div class="review-author">
+              <div class="review-avatar" style="background:#FCE7F3;color:#db2777">DK</div>
+              <div><strong>David Kim</strong><br><span>Founder, Urban Goods Co.</span></div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"As a growing agency, we needed CRM, chat, and project tracking in one place. OnCall delivered exactly that with a clean, fast interface that our team actually enjoys using."</p>
+            <div class="review-author">
+              <div class="review-avatar" style="background:#EEF2FF;color:#0055FF">LR</div>
+              <div><strong>Laura Rodriguez</strong><br><span>CEO, BrightPixel Agency</span></div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"The built-in video meetings and chat mean my remote team doesn't need Zoom or Slack anymore. Combined with the HR module for leave management, it's everything in one."</p>
+            <div class="review-author">
+              <div class="review-avatar" style="background:#F0FDF4;color:#16a34a">MT</div>
+              <div><strong>Michael Torres</strong><br><span>CTO, RemoteFirst Labs</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="reviews-nav">
+          <button class="review-btn" id="reviewPrev" aria-label="Previous">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 4l-6 6 6 6"/></svg>
+          </button>
+          <button class="review-btn" id="reviewNext" aria-label="Next">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq">
+    <div class="container faq-inner">
+      <div class="faq-visual">
+        <div class="faq-illustration">
+          <svg viewBox="0 0 300 300" fill="none">
+            <rect x="20" y="40" width="260" height="220" rx="20" fill="#F3F4F6"/>
+            <rect x="40" y="70" width="100" height="12" rx="6" fill="#D1D5DB"/>
+            <rect x="40" y="95" width="160" height="8" rx="4" fill="#E5E7EB"/>
+            <rect x="40" y="115" width="140" height="8" rx="4" fill="#E5E7EB"/>
+            <rect x="40" y="145" width="100" height="12" rx="6" fill="#D1D5DB"/>
+            <rect x="40" y="170" width="180" height="8" rx="4" fill="#E5E7EB"/>
+            <rect x="40" y="190" width="120" height="8" rx="4" fill="#E5E7EB"/>
+            <circle cx="240" cy="85" r="25" fill="#EEF2FF"/>
+            <text x="234" y="92" fill="#0055FF" font-size="28" font-weight="700">?</text>
+            <circle cx="220" cy="175" r="20" fill="#F0FDF4"/>
+            <path d="M213 175l4 4 8-8" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="faq-content">
+        <div class="section-label">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect width="20" height="20" rx="4" fill="#EEF2FF"/><text x="6" y="15" fill="#0055FF" font-size="13" font-weight="700">?</text></svg>
+          <span>FAQ</span>
+        </div>
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-num">01</span> How does OnCall help manage remote teams? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg></button>
+            <div class="faq-a"><p>OnCall includes real-time chat with channels and DMs, HD video meetings with screen sharing, and file sharing — all built in. Your team can collaborate from anywhere without switching between Slack, Zoom, and Dropbox.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-num">02</span> Is OnCall suitable for small businesses? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg></button>
+            <div class="faq-a"><p>Absolutely. Our Starter plan is free for up to 3 users and includes all core modules. As your team grows, you can seamlessly upgrade to Business or Enterprise without migrating data.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-num">03</span> Can I try OnCall before committing? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg></button>
+            <div class="faq-a"><p>Yes! Our Starter plan is completely free with no credit card required. For Business and Enterprise plans, we offer a 14-day free trial so you can explore all premium features before deciding.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-num">04</span> What modules are included in OnCall? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg></button>
+            <div class="faq-a"><p>OnCall includes CRM, Chat, Video Meetings, Helpdesk, Accounting, HR, Inventory, Point of Sale, Social Media Management, and Cloud Drive — all fully integrated and included in every plan.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-num">05</span> How does OnCall handle data security? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg></button>
+            <div class="faq-a"><p>OnCall is built on Cloudflare's global infrastructure with encryption in transit and at rest. We provide role-based access controls, complete multi-tenant data isolation, and comprehensive audit logging for compliance.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container newsletter-inner">
+      <h2>Stay informed and inspired with our monthly newsletter!</h2>
+      <form class="newsletter-form" onsubmit="event.preventDefault();this.classList.add('submitted');this.querySelector('.nf-success').style.display='block';this.querySelector('.nf-fields').style.display='none';">
+        <div class="nf-fields">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </div>
+        <div class="nf-success" style="display:none">Thank you! Your submission has been received!</div>
+      </form>
     </div>
   </section>
 
   <!-- Footer -->
   <footer>
-    <div class="footer-inner">
+    <div class="container footer-inner">
       <div class="footer-brand">
-        <a href="#" class="logo">
-          <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#111"/><path d="M10 16a6 6 0 1112 0 6 6 0 01-12 0z" stroke="#fff" stroke-width="2"/><circle cx="16" cy="10" r="2" fill="#4ade80"/></svg>
+        <a href="/" class="logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#0055FF"/><path d="M10 16a6 6 0 1112 0 6 6 0 01-12 0z" stroke="#fff" stroke-width="2.5"/><circle cx="16" cy="10" r="2" fill="#4ade80"/></svg>
           <span>OnCall</span>
         </a>
-        <p>The all-in-one platform for modern teams.</p>
+        <p>Access every tool your team needs — CRM, chat, meetings, helpdesk, accounting, and more — all in one platform.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+        </div>
       </div>
       <div class="footer-links">
         <div>
           <h4>Product</h4>
-          <a href="#">Features</a>
-          <a href="#">Pricing</a>
-          <a href="#">Changelog</a>
-          <a href="#">Roadmap</a>
+          <a href="#features">Features</a>
+          <a href="#modules">Modules</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#pricing">Pricing</a>
         </div>
         <div>
           <h4>Company</h4>
@@ -345,13 +491,14 @@
         </div>
         <div>
           <h4>Legal</h4>
-          <a href="/privacy.html">Privacy</a>
-          <a href="#">Terms</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Cookie Policy</a>
           <a href="#">Security</a>
         </div>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="container footer-bottom">
       <p>&copy; 2026 OnCall. All rights reserved.</p>
     </div>
   </footer>
